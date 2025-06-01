@@ -38,4 +38,5 @@ MongoDB es una base de datos NoSQL orientada a documentos. Permite almacenar inf
 1. Ve a: `Panel de control > Sistema > Configuración avanzada del sistema > Variables de entorno`
 2. Agrega al `Path` del sistema esta ruta:
 
+### Y por ultimo abre MongoDB Compass si lo instalaste
 ![image](https://github.com/user-attachments/assets/fd16ce12-58b9-49c7-86d9-4590d1eb1396)
