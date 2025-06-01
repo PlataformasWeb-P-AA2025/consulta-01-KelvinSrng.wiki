@@ -6,6 +6,7 @@ MongoDB es una base de datos NoSQL orientada a documentos. Permite almacenar inf
 
 ---
 
+
 ## Instalación de MongoDB en Windows
 
 ### Requisitos previos
@@ -28,7 +29,13 @@ MongoDB es una base de datos NoSQL orientada a documentos. Permite almacenar inf
 4. Marca la opción **Install MongoDB as a Service**
 5. (Opcional) Instala MongoDB Compass para usar una interfaz gráfica
 
+![image](https://github.com/user-attachments/assets/bc3dd928-4a36-4a69-97a1-5abbfd78fdbf)
+![image](https://github.com/user-attachments/assets/a8069347-c139-4f6d-9d02-61eca7e9b660)
+
+
 ### Paso 3: Configurar variables de entorno
 
 1. Ve a: `Panel de control > Sistema > Configuración avanzada del sistema > Variables de entorno`
 2. Agrega al `Path` del sistema esta ruta:
+
+![image](https://github.com/user-attachments/assets/fd16ce12-58b9-49c7-86d9-4590d1eb1396)
