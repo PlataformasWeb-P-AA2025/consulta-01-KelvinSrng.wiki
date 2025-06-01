@@ -19,11 +19,10 @@ MongoDB es una base de datos NoSQL orientada a documentos. Permite almacenar inf
 2. Elige:
    - **Versión**: la más reciente estable
    - **Plataforma**: Windows
-   - **Paquete**: MSI
 
 ### Paso 2: Instalar MongoDB
 
-1. Ejecuta el instalador `.msi`
+1. Ejecuta el instalador
 2. Acepta los términos de uso
 3. Selecciona el tipo de instalación **Complete**
 4. Marca la opción **Install MongoDB as a Service**
